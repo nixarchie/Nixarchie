@@ -1,5 +1,5 @@
 
-## 【 About me(me) 】
+## About me(me)
 
 - I use Linux/BSD.
 - I happen to touch grass sometimes.
