@@ -11,7 +11,7 @@
 
 ## Social
 
-- Reddit: u/TGamer_1
+- Reddit: `u/TGamer_1`
 
 > I like my systems minimal, reproducible, and slightly cursed.
 
