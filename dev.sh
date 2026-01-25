@@ -60,29 +60,6 @@ install() {
   esac
 }
 
-# targets="kitty code"
-#
-# missing=""
-#
-# for t in $targets; do
-#   if ! have "$t"; then
-#     missing="$missing $t"
-#   fi
-# done
-#
-# if [ -z "$missing" ]; then
-#   # all installed
-#   for t in $targets; do
-#     "$t" >/dev/null 2>&1 &
-#   done
-# else
-#   printf 'Missing:%s\n' "$missing"
-#   install $missing
-#   for t in $targets; do
-#     "$t" >/dev/null 2>&1 &
-#   done
-# fi
-
 targets="kitty code"
 missing=""
 
